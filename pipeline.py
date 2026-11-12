@@ -1,9 +1,8 @@
 """
 Beginner data-engineering practice project using pandas.
 
-The script demonstrates a simple batch pipeline: read a CSV, clean missing
-numeric values, add a derived high-earner flag, filter matching rows, and
-write the result to a new CSV file.
+The script demonstrates a simple batch pipeline: 1.) read a CSV, 2.) clean missing numeric values, 3.) add a derived high-earner flag, 
+4.) filter matching rows, and 5.) write the result to a new CSV file.
 """
 import pandas as pd
 
@@ -36,7 +35,7 @@ print(df)
 
 def transform_data(df):
     """Add a Boolean flag for rows with a salary strictly above £50,000."""
-    # Comparing each salary to the threshold produces True/False values.
+    # Comparing each salary to the threshold produces boolean (True/False) values.
     df["high_earner"] = df["salary"] > 50000
     print("Data transformed succesfully")
     return df
